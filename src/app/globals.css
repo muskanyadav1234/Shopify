@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* App-level resets; widget page uses the same tokens for consistency */
+html,
+body {
+  height: 100%;
+}
